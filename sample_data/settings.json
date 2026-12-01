@@ -1,0 +1,27 @@
+{
+  "organisation": "Tailwind Traders",
+  "review": "2026-12-01 09:00:00",
+  "fail_pct": 10,
+  "fail_red_pct": 25,
+  "min_failed": 5,
+  "pending_days": 7,
+  "stale_days": 365,
+  "old_devices": 25,
+  "core_apps": [
+    "Microsoft 365 Apps",
+    "Company Portal",
+    "Google Chrome",
+    "Cisco Secure Client",
+    "7-Zip",
+    "Adobe Acrobat Reader",
+    "HP Universal Print Driver"
+  ],
+  "score_amber": 90,
+  "score_red": 75,
+  "previous_score": 36.2,
+  "owners": {
+    "packaging": "Rocío Fuentes (Packaging)",
+    "endpoint": "Andrés Molina (Endpoint engineering)",
+    "servicedesk": "Teresa Lago (Service desk lead)"
+  }
+}

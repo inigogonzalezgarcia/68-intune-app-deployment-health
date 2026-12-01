@@ -1,0 +1,38 @@
+AppId,Group,Intent,Members
+app-001,All users,required,860
+app-002,All devices,required,860
+app-003,All devices,required,860
+app-004,APP-Lisbon-Office,required,140
+app-006,All devices,required,860
+app-007,All devices,required,860
+app-009,All devices,required,860
+app-010,All devices,required,860
+app-011,APP-Warehouse-Zaragoza,required,210
+app-012,APP-PowerBI,required,120
+app-013,APP-Finance,required,64
+app-014,APP-SAPGUI-Finance-Pilot,required,0
+app-015,APP-Visio-Users,available,0
+app-016,All devices,required,860
+app-018,All users,required,860
+app-019,APP-ERP-Clients,required,145
+app-019,APP-ERP-Clients,uninstall,145
+app-021,APP-Lisbon-Office,required,140
+app-022,All devices,required,860
+app-023,APP-ERP-Clients,required,145
+app-025,APP-Engineering-CAD,required,38
+app-026,APP-Engineering-CAD,required,38
+app-027,All users,available,860
+app-028,APP-Developers,available,45
+app-029,APP-Developers,available,45
+app-030,APP-Developers,available,45
+app-031,APP-Developers,available,45
+app-032,APP-Developers,available,45
+app-033,APP-Developers,available,45
+app-034,APP-Developers,available,45
+app-035,All users,available,860
+app-036,All users,available,860
+app-041,APP-Design,available,22
+app-042,APP-Design,required,22
+app-043,APP-HR,required,30
+app-044,APP-Warehouse-Zaragoza,required,210
+app-046,APP-ERP-Clients,required,145

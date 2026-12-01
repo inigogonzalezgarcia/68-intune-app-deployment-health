@@ -1,0 +1,47 @@
+AppId,App,Publisher,Version,Type,Created,Updated,Owner,InstallCommand,UninstallCommand,Supersedes
+app-001,Microsoft 365 Apps for enterprise,Microsoft,,#microsoft.graph.officeSuiteApp,2026-09-15,2026-10-14,Workplace,,,
+app-002,Company Portal,Microsoft,,#microsoft.graph.winGetApp,2026-02-28,2026-03-02,Workplace,,,
+app-003,Google Chrome 131.0.6778.86,Google,131.0.6778.86,#microsoft.graph.win32LobApp,2026-10-16,2026-11-18,Workplace,msiexec /i google.msi /qn /norestart,msiexec /x {E5EDF01E-AD85-7EC6-B383-285920849812} /qn,app-004
+app-004,Google Chrome 128.0.6613.120,Google,128.0.6613.120,#microsoft.graph.win32LobApp,2026-08-03,2026-08-27,Workplace,msiexec /i google.msi /qn /norestart,msiexec /x {495CCAC8-B171-BF75-9B70-2A61C0599624} /qn,app-005
+app-005,Google Chrome 126.0.6478.127,Google,126.0.6478.127,#microsoft.graph.win32LobApp,2026-06-01,2026-06-25,Workplace,msiexec /i google.msi /qn /norestart,msiexec /x {BDA16612-E4D6-CCF4-1F55-8CBB6968C695} /qn,
+app-006,7-Zip 23.01 (x64),Igor Pavlov,23.01,#microsoft.graph.win32LobApp,2026-03-23,2026-04-08,Workplace,msiexec /i 7-zip.msi /qn /norestart,msiexec /x {CC2B5072-A919-70C5-2D55-301E6AC1047F} /qn,app-007
+app-007,7-Zip 22.01 (x64),Igor Pavlov,22.01,#microsoft.graph.win32LobApp,2025-02-01,2025-02-11,Workplace,msiexec /i 7-zip.msi /qn /norestart,msiexec /x {DCC82363-174C-3CDC-3D8D-1566C361ECA5} /qn,app-008
+app-008,7-Zip 19.00 (x64),Igor Pavlov,19.00,#microsoft.graph.win32LobApp,2023-09-18,2023-09-19,,msiexec /i 7-zip.msi /qn /norestart,msiexec /x {19AF3F9A-C6FA-F042-8648-A4F3AB2C00AD} /qn,
+app-009,Cisco Secure Client 5.1.6.103,Cisco,5.1.6.103,#microsoft.graph.win32LobApp,2026-09-30,2026-10-28,Network,msiexec /i cisco.msi /qn /norestart,msiexec /x {D44B91D9-9298-20B8-3777-C89ADB904A4D} /qn,
+app-010,Adobe Acrobat Reader 24.004.20220,Adobe,24.004.20220,#microsoft.graph.win32LobApp,2026-09-07,2026-10-06,Workplace,msiexec /i adobe.msi /qn /norestart,msiexec /x {B7C286B8-0FE4-5948-EE83-508F346CFC44} /qn,
+app-011,Zebra label printer driver 1.8.3,Zebra Technologies,1.8.3,#microsoft.graph.win32LobApp,2026-09-12,2026-09-15,Warehouse IT,msiexec /i zebra.msi /qn /norestart,msiexec /x {97EFF245-8245-BD7F-C715-EF28E632AAD8} /qn,
+app-012,Power BI Desktop 2.138.1452.0,Microsoft,2.138.1452.0,#microsoft.graph.win32LobApp,2026-10-09,2026-11-04,Data,msiexec /i power.msi /qn /norestart,msiexec /x {E81499D3-1D16-F2AC-4C91-8A0494EB2C96} /qn,
+app-013,Power BI Desktop,Microsoft,,#microsoft.graph.winGetApp,2025-11-15,2025-12-10,,,,
+app-014,SAP GUI for Windows 8.0,SAP,8.0,#microsoft.graph.win32LobApp,2026-09-07,2026-09-30,Finance IT,msiexec /i sap.msi /qn /norestart,msiexec /x {929D5C8D-861B-64B6-360B-DC586F796C80} /qn,
+app-015,Microsoft Visio (Plan 2),Microsoft,,#microsoft.graph.officeSuiteApp,2026-04-07,2026-05-12,Workplace,,,
+app-016,Notepad++ 8.6.9,Notepad++ Team,8.6.9,#microsoft.graph.win32LobApp,2026-07-17,2026-07-21,,msiexec /i notepadpp.msi /qn /norestart,msiexec /x {278314C9-4D6F-517A-9DE1-E1603C76D978} /qn,app-017
+app-017,Notepad++ 8.5.8,Notepad++ Team,8.5.8,#microsoft.graph.win32LobApp,2025-09-26,2025-10-02,,msiexec /i notepadpp.msi /qn /norestart,msiexec /x {5DE6CCC2-34B5-AD4C-F07C-A97A37912842} /qn,
+app-018,Paint.NET 5.0.13,dotPDN,5.0.13,#microsoft.graph.win32LobApp,2026-03-13,2026-03-17,,msiexec /i paint.net.msi /qn /norestart,,
+app-019,Java 8 Update 401,Oracle,8.0.4010,#microsoft.graph.win32LobApp,2026-01-30,2026-02-03,Finance IT,msiexec /i java.msi /qn /norestart,msiexec /x {A3352D66-E088-A916-3222-5A6884C6BD03} /qn,app-020
+app-020,Java 8 Update 381,Oracle,8.0.3810,#microsoft.graph.win32LobApp,2025-08-07,2025-08-19,Finance IT,msiexec /i java.msi /qn /norestart,msiexec /x {BD750765-EAAE-A8BF-EFE4-F5EB4F77BE22} /qn,
+app-021,FortiClient VPN 7.0.7,Fortinet,7.0.7,#microsoft.graph.win32LobApp,2025-04-21,2025-05-20,Network,msiexec /i forticlient.msi /qn /norestart,msiexec /x {282E69D2-6D96-6E56-F5FD-B56A692F9DA7} /qn,
+app-022,HP Universal Print Driver 7.0.1,HP,7.0.1,#microsoft.graph.win32LobApp,2024-09-28,2024-11-02,,msiexec /i hp.msi /qn /norestart,msiexec /x {5DDDBFF7-5433-ED46-BCAA-D247725DCE85} /qn,
+app-023,Citrix Workspace 2409,Citrix,24.9.0.133,#microsoft.graph.win32LobApp,2026-09-18,2026-10-21,Finance IT,msiexec /i citrix.msi /qn /norestart,msiexec /x {02C13AF7-D775-2350-27F5-C9B1B0FB00F7} /qn,app-024
+app-024,Citrix Workspace 2309,Citrix,23.9.1.104,#microsoft.graph.win32LobApp,2025-10-24,2025-11-12,Finance IT,msiexec /i citrix.msi /qn /norestart,msiexec /x {18269B3C-8052-92C4-D4F5-1B7714F0A54E} /qn,
+app-025,AutoCAD LT 2025,Autodesk,25.0,#microsoft.graph.win32LobApp,2026-05-26,2026-06-03,Engineering,msiexec /i autocad.msi /qn /norestart,msiexec /x {5847F365-2252-78B4-0944-149D3D7D9B54} /qn,
+app-026,eDrawings 2025,Dassault Systèmes,33.1,#microsoft.graph.win32LobApp,2026-04-25,2026-04-29,Engineering,msiexec /i edrawings.msi /qn /norestart,msiexec /x {9404D17D-4679-ED3C-2E92-B0FADBF1D804} /qn,
+app-027,draw.io Desktop 24.7.17,JGraph,24.7.17,#microsoft.graph.win32LobApp,2026-07-27,2026-08-11,,msiexec /i draw.io.msi /qn /norestart,,
+app-028,Git for Windows 2.47.0,The Git Development Community,2.47.0,#microsoft.graph.win32LobApp,2026-09-10,2026-10-09,Development,msiexec /i git.msi /qn /norestart,msiexec /x {0D1D399E-0E5B-6A65-4B38-3D994140938E} /qn,
+app-029,Visual Studio Code 1.95.3,Microsoft,1.95.3,#microsoft.graph.win32LobApp,2026-10-29,2026-11-13,Development,msiexec /i visual.msi /qn /norestart,msiexec /x {2D4D4FCA-00A8-25FC-C410-B7A8D0235C8A} /qn,
+app-030,Python 3.12.7,Python Software Foundation,3.12.7,#microsoft.graph.win32LobApp,2026-08-25,2026-10-02,,msiexec /i python.msi /qn /norestart,msiexec /x {B29D732E-B79B-A30F-12C1-96561824E5D7} /qn,
+app-031,Postman 11.20,Postman,11.20,#microsoft.graph.win32LobApp,2026-10-18,2026-11-06,Development,msiexec /i postman.msi /qn /norestart,,
+app-032,WinSCP 6.3.5,Martin Prikryl,6.3.5,#microsoft.graph.win32LobApp,2026-09-19,2026-09-24,,msiexec /i winscp.msi /qn /norestart,msiexec /x {4DF0A919-A1ED-E89F-242E-D04B328355A2} /qn,
+app-033,PuTTY 0.81,Simon Tatham,0.81,#microsoft.graph.win32LobApp,2026-03-22,2026-04-16,Network,msiexec /i putty.msi /qn /norestart,msiexec /x {44B41C57-60EC-FD5E-B998-CAFB6839DF7C} /qn,
+app-034,KeePassXC 2.7.9,KeePassXC Team,2.7.9,#microsoft.graph.win32LobApp,2026-06-25,2026-07-08,Security,msiexec /i keepassxc.msi /qn /norestart,msiexec /x {C164C3A5-CA4F-8AA4-9070-3B40D0C5532F} /qn,
+app-035,Greenshot 1.2.10,Greenshot,1.2.10,#microsoft.graph.win32LobApp,2026-02-25,2026-02-26,,msiexec /i greenshot.msi /qn /norestart,,
+app-036,Zoom Workplace 6.2.6,Zoom,6.2.6,#microsoft.graph.win32LobApp,2026-10-14,2026-11-02,Workplace,msiexec /i zoom.msi /qn /norestart,msiexec /x {0363C3B6-96B4-93A3-4FD2-7FFBB5286635} /qn,app-037
+app-037,Zoom 5.17.11,Zoom,5.17.11,#microsoft.graph.win32LobApp,2025-03-02,2025-03-04,Workplace,msiexec /i zoom.msi /qn /norestart,msiexec /x {7E9FD06D-43B1-B587-F7FE-E021522E6F6B} /qn,
+app-038,Mozilla Firefox 115 ESR,Mozilla,115.16.1,#microsoft.graph.win32LobApp,2025-08-24,2025-09-30,,msiexec /i mozilla.msi /qn /norestart,msiexec /x {417F1CE5-61C4-A875-8FC7-C3712A0B45B8} /qn,
+app-039,VLC media player 3.0.18,VideoLAN,3.0.18,#microsoft.graph.win32LobApp,2024-11-08,2024-12-05,,msiexec /i vlc.msi /qn /norestart,msiexec /x {E1AAE873-7F42-87B7-EDE6-1A1CA4878331} /qn,
+app-040,Snagit 2022,TechSmith,22.1.4,#microsoft.graph.win32LobApp,2024-12-12,2025-01-20,,msiexec /i snagit.msi /qn /norestart,msiexec /x {17D59FB1-BA1A-170A-3D8B-BCE5F102DBD4} /qn,
+app-041,Snagit 2024,TechSmith,24.2.0,#microsoft.graph.win32LobApp,2026-04-23,2026-05-07,,msiexec /i snagit.msi /qn /norestart,msiexec /x {657C36E1-B361-C5C0-DDBB-1FF0FF2FE2D5} /qn,
+app-042,Adobe Photoshop 2025,Adobe,26.0,#microsoft.graph.win32LobApp,2026-10-02,2026-10-17,Design,msiexec /i adobe.msi /qn /norestart,msiexec /x {9D3D7BA6-B9A8-FB7A-FFEC-13C469B36D2F} /qn,
+app-043,Workday Integration Tool,Tailwind Traders,3.4,#microsoft.graph.win32LobApp,2026-01-05,2026-01-28,HR IT,msiexec /i workday.msi /qn /norestart,msiexec /x {090F16D9-E982-30A0-0C95-8A5E66FE97CD} /qn,
+app-044,WMS Handheld Sync 4.2,Tailwind Traders,4.2.0,#microsoft.graph.win32LobApp,2026-06-05,2026-06-30,Warehouse IT,msiexec /i wms.msi /qn /norestart,msiexec /x {B99A668D-509E-A1E7-6F82-7D6958CC5654} /qn,
+app-045,Microsoft Teams classic,Microsoft,1.7.00,#microsoft.graph.win32LobApp,2024-05-08,2024-06-12,,msiexec /i microsoft.msi /qn /norestart,msiexec /x {19455F1C-708A-0570-69B4-5B3D8163E10D} /qn,
+app-046,ERP Client 11.2,Tailwind Traders,11.2,#microsoft.graph.win32LobApp,2026-08-22,2026-09-09,Finance IT,msiexec /i erp.msi /qn /norestart,msiexec /x {878B5347-2C91-D89C-7BBE-F47CCEAD558F} /qn,
